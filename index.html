@@ -1,0 +1,248 @@
+<!doctype html><meta charset="utf-8">
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Sheng-Wei Kuo | Computer Science, NYCU</title>
+<meta name="description" content="Sheng-Wei Kuo is an undergraduate student in Computer Science at National Yang Ming Chiao Tung University, interested in EEG and brain-computer interfaces.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231f4e79'/%3E%3Ctext x='16' y='21.5' font-family='Georgia,serif' font-size='15' text-anchor='middle' fill='%23fff'%3ESK%3C/text%3E%3C/svg%3E">
+<style>
+:root {
+  --bg: #fdfcfa;
+  --text: #22252a;
+  --muted: #585e67;
+  --rule: #dcd8d0;
+  --accent: #1f4e79;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "Source Serif 4", Georgia, "Songti TC", "Noto Serif TC", serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15171b;
+    --text: #e2e0db;
+    --muted: #a5a8ae;
+    --rule: #32363d;
+    --accent: #92bce6;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.page { max-width: 49rem; margin: 0 auto; padding: 4.5rem 1.75rem 3rem; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+.skip { position: absolute; left: -999rem; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--bg); padding: 0.4rem 0.8rem; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
+ul { list-style: none; }
+
+header { padding-bottom: 2rem; }
+h1 { font-size: 2.35rem; font-weight: 600; line-height: 1.15; letter-spacing: -0.005em; }
+h1 .zh { margin-left: 0.7rem; font-size: 1.15rem; font-weight: 400; color: var(--muted); letter-spacing: 0.08em; white-space: nowrap; }
+.role { margin-top: 0.8rem; color: var(--muted); }
+.links { margin-top: 0.9rem; display: flex; flex-wrap: wrap; column-gap: 1.6rem; row-gap: 0.2rem; font-size: 0.98rem; }
+
+section {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 1fr);
+  column-gap: 2rem;
+  padding: 1.9rem 0 2rem;
+  border-top: 1px solid var(--rule);
+}
+h2 {
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding-top: 0.28rem;
+}
+.nb { white-space: nowrap; }
+.interests li + li { margin-top: 0.3rem; }
+
+.entry { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1.25rem; align-items: baseline; }
+.entry > * { grid-column: 1 / -1; }
+.entry > h3 { grid-column: 1; grid-row: 1; }
+.entry > .when { grid-column: 2; grid-row: 1; text-align: right; }
+h3 { font-size: 1.0625rem; font-weight: 600; line-height: 1.45; }
+.when { color: var(--muted); font-size: 0.95rem; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.sub { color: var(--muted); font-size: 0.98rem; }
+.entry p:not(.sub):not(.when) { margin-top: 0.3rem; }
+.entries > * + * { margin-top: 1.5rem; }
+.entries > p { margin-top: 1.4rem; }
+
+.group + .group { margin-top: 1.6rem; }
+.group > h3 { font-weight: 400; font-style: italic; color: var(--muted); margin-bottom: 0.5rem; }
+.awards .entry + .entry { margin-top: 0.75rem; }
+.awards h4 { margin: 0; font-size: 1.0625rem; font-weight: 400; line-height: 1.45; grid-column: 1; grid-row: 1; }
+
+.contact { display: grid; grid-template-columns: 4.75rem minmax(0, 1fr); row-gap: 0.35rem; align-content: start; }
+.contact dt { color: var(--muted); }
+.contact dd { overflow-wrap: anywhere; }
+
+footer { border-top: 1px solid var(--rule); padding-top: 1.25rem; font-size: 0.9rem; color: var(--muted); }
+
+@media (max-width: 43rem) {
+  body { font-size: 1rem; }
+  .page { padding: 2.5rem 1.25rem 2rem; }
+  h1 { font-size: 2rem; }
+  h1 .zh { display: block; margin: 0.4rem 0 0; font-size: 1.05rem; }
+  .links li:first-child { flex-basis: 100%; }
+  .body .entry:not(li) > h3 { grid-column: 1 / -1; }
+  .body .entry:not(li) > .when { grid-column: 1 / -1; grid-row: auto; text-align: left; }
+  section { display: block; padding: 1.6rem 0 1.7rem; }
+  h2 { margin-bottom: 0.9rem; padding: 0; }
+  h3, .awards h4 { font-size: 1rem; }
+}
+
+@media print {
+  :root { --bg: #fff; --text: #000; --muted: #444; --rule: #bbb; --accent: #1f4e79; }
+  @page { margin: 14mm 15mm; }
+  html { font-size: 10.5pt; }
+  body { font-size: 1rem; line-height: 1.45; }
+  .page { max-width: none; padding: 0; }
+  .skip, footer { display: none; }
+  header { padding-bottom: 1rem; }
+  section { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); column-gap: 1.25rem; padding: 0.9rem 0 1rem; }
+  h2 { padding-top: 0.2rem; margin: 0; }
+  h3, .awards h4 { font-size: 1rem; }
+  .entry, .group, .contact { break-inside: avoid; }
+  h3 { break-after: avoid; }
+  .entries > * + * { margin-top: 0.8rem; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+
+<header>
+  <h1>Sheng-Wei Kuo <span class="zh" lang="zh-Hant">郭勝威</span></h1>
+  <p class="role">Undergraduate student, <span class="nb">Department of Computer Science</span><br>National Yang Ming <span class="nb">Chiao Tung University (NYCU)</span></p>
+  <ul class="links">
+    <li><a href="mailto:guosw.cs13@nycu.edu.tw">guosw.cs13@nycu.edu.tw</a></li>
+    <li><a href="https://github.com/william1010121">GitHub</a></li>
+    <li><a href="https://www.kaggle.com/william950615">Kaggle</a></li>
+  </ul>
+</header>
+
+<main id="main">
+
+<section aria-labelledby="about">
+  <h2 id="about">About</h2>
+  <div class="body">
+    <p>I am a computer science undergraduate at NYCU in Hsinchu, Taiwan. I do research in the <a href="https://sites.google.com/view/wei-cecnl/">Laboratory for Brain and Computational Intelligence</a>, advised by <span class="nb">Prof. <a href="https://www.cs.nycu.edu.tw/members/detail/cswei">Chun-Shu Wei</a></span>. I am also a member of the department’s <span class="nb">CS IT</span> Center.</p>
+  </div>
+</section>
+
+<section aria-labelledby="interests">
+  <h2 id="interests">Research interests</h2>
+  <ul class="body interests">
+    <li>EEG and brain-computer interfaces</li>
+    <li>Domain adaptation and test-time adaptation</li>
+    <li>SPD matrices and Riemannian geometry</li>
+  </ul>
+</section>
+
+<section aria-labelledby="education">
+  <h2 id="education">Education</h2>
+  <div class="body">
+    <div class="entry">
+      <h3>National Yang Ming <span class="nb">Chiao Tung University</span></h3>
+      <p class="when">2024 – 2028</p>
+      <p>B.S. in Computer Science, <span class="nb">expected June 2028</span></p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="experience">
+  <h2 id="experience">Experience</h2>
+  <div class="body">
+    <div class="entry">
+      <h3>CS IT Center Member</h3>
+      <p class="when">Sep 2024 – Present</p>
+      <p class="sub">Mail, System and Web Teams, NYCU</p>
+      <p>Supported course-account provisioning and computing access for a parallel programming course.</p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="projects">
+  <h2 id="projects">Selected projects</h2>
+  <div class="body entries">
+    <article class="entry">
+      <h3>3D Light Source Direction Estimation</h3>
+      <p class="when">2026</p>
+      <p class="sub">TSMC IT CareerHack · team project</p>
+      <p>Implemented a differentiable PyTorch renderer for a computer vision and <span class="nb">physics-informed</span> neural network pipeline. Added RGB-encoded depth decoding and built a Three.js viewer for point clouds and predicted surface normals.</p>
+    </article>
+    <article class="entry">
+      <h3>Kubernetes GitOps Infrastructure</h3>
+      <p class="when">2025 – 2026</p>
+      <p class="sub">Personal project</p>
+      <p>Configured deployments with Flux, Kustomize and Helm, including SOPS secret decryption, automated container-image updates and <span class="nb">pull-request</span> preview environments.</p>
+    </article>
+    <article class="entry">
+      <h3><a href="https://github.com/william1010121/ai-cgroup">ai-cgroup / rbox</a></h3>
+      <p class="when">2026</p>
+      <p class="sub">Bash, Docker, Linux</p>
+      <p>A command-line tool for running per-project Docker containers on macOS with CPU, memory and process-count limits.</p>
+    </article>
+    <p class="sub">Also on GitHub: <a href="https://github.com/william1010121/termlatex">termlatex</a>, a terminal Markdown reader with LaTeX math rendering, and <a href="https://github.com/william1010121/web-laas">web-laas</a>, LaTeX snippets for web editors.</p>
+  </div>
+</section>
+
+<section aria-labelledby="awards">
+  <h2 id="awards">Honors and awards</h2>
+  <div class="body awards">
+    <div class="group">
+      <h3>Competitive programming</h3>
+      <ul>
+        <li class="entry"><h4>ICPC Asia Taichung Regional Contest</h4><span class="when">2025</span><span class="sub">Silver Medal, 24th of 110 teams</span></li>
+        <li class="entry"><h4>ICPC Asia Taichung Regional Contest</h4><span class="when">2024</span><span class="sub">Bronze Medal, 34th of 110 teams</span></li>
+        <li class="entry"><h4>Taiwan Online Programming Contest</h4><span class="when">2025</span><span class="sub">19th of 228 teams</span></li>
+        <li class="entry"><h4>Taiwan Online Programming Contest</h4><span class="when">2024</span><span class="sub">24th place</span></li>
+      </ul>
+    </div>
+    <div class="group">
+      <h3>Machine learning · Kaggle Competitions Expert</h3>
+      <ul>
+        <li class="entry"><h4>Kaggriculture</h4><span class="when">2026</span><span class="sub">Silver Medal</span></li>
+        <li class="entry"><h4>PTCG AI Battle Challenge Simulation</h4><span class="when">2026</span><span class="sub">Bronze Medal</span></li>
+      </ul>
+    </div>
+    <div class="group">
+      <h3>Hackathons and high-performance computing</h3>
+      <ul>
+        <li class="entry"><h4>TSMC IT CareerHack</h4><span class="when">2026</span><span class="sub">2nd Place, Group A: <span class="nb">AI-Powered Collaboration</span></span></li>
+        <li class="entry"><h4>Hsinchu × Mei-Chu Hackathon</h4><span class="when">2026</span><span class="sub">2nd Place, Advantest Hackathon Track</span></li>
+        <li class="entry"><h4>HiPAC</h4><span class="when">2026</span><span class="sub">Honorable Mention, quantum-computing application challenge</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="contact">
+  <h2 id="contact">Contact</h2>
+  <dl class="body contact">
+    <dt>Email</dt><dd><a href="mailto:guosw.cs13@nycu.edu.tw">guosw.cs13@nycu.edu.tw</a></dd>
+    <dt>GitHub</dt><dd><a href="https://github.com/william1010121">github.com/william1010121</a></dd>
+    <dt>Kaggle</dt><dd><a href="https://www.kaggle.com/william950615">kaggle.com/william950615</a></dd>
+  </dl>
+</section>
+
+</main>
+
+<footer>Sheng-Wei Kuo · Hsinchu, Taiwan</footer>
+</div>
+</body>
+</html>
